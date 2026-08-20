@@ -1,0 +1,750 @@
+* {
+  box-sizing: border-box;
+}
+
+.authPage {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  font-family: Arial, sans-serif;
+}
+
+.authLeft {
+  background:
+    linear-gradient(
+      rgba(10, 10, 10, 0.82),
+      rgba(10, 10, 10, 0.82)
+    ),
+    url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200");
+
+  background-size: cover;
+  background-position: center;
+
+  color: white;
+
+  padding: 50px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.authLogo {
+  color: inherit;
+  text-decoration: none;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.authLogo > span,
+.dashboardLogo > span {
+  width: 40px;
+  height: 40px;
+
+  display: inline-grid;
+  place-items: center;
+
+  background: #ff6500;
+  color: white;
+
+  border-radius: 7px;
+}
+
+.authLeft h1 {
+  font-size: 55px;
+  line-height: 1.05;
+
+  margin-bottom: 20px;
+}
+
+.authLeft p {
+  color: #ccc;
+  line-height: 1.7;
+  max-width: 550px;
+}
+
+.authTag,
+.smallOrange {
+  color: #ff6500 !important;
+
+  letter-spacing: 2px;
+
+  font-size: 11px;
+
+  font-weight: 800;
+}
+
+.authRight {
+  display: grid;
+  place-items: center;
+
+  padding: 40px;
+
+  background: #f7f7f5;
+}
+
+.authCard {
+  width: min(450px, 100%);
+
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  box-shadow:
+    0 25px 70px
+    rgba(0, 0, 0, 0.08);
+}
+
+.authCard h2 {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.authDescription {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.authCard form {
+  display: flex;
+  flex-direction: column;
+
+  gap: 17px;
+}
+
+.authCard label,
+.sellerForm label {
+  display: block;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.authCard input,
+.sellerForm input {
+  width: 100%;
+
+  margin-top: 7px;
+
+  padding: 13px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 7px;
+
+  outline: none;
+}
+
+.authCard input:focus,
+.sellerForm input:focus {
+  border-color: #ff6500;
+}
+
+.authSubmit,
+.orangeButton {
+  border: none;
+
+  background: #ff6500;
+  color: white;
+
+  padding: 14px 20px;
+
+  border-radius: 7px;
+
+  font-weight: 800;
+
+  cursor: pointer;
+}
+
+.authSubmit:hover,
+.orangeButton:hover {
+  background: #e95d00;
+}
+
+.authMessage {
+  background: #fff4eb;
+
+  color: #b74b00;
+
+  padding: 12px;
+
+  font-size: 12px;
+
+  border-radius: 6px;
+}
+
+.switchAuth {
+  width: 100%;
+
+  margin-top: 16px;
+
+  border: none;
+
+  background: transparent;
+
+  color: #555;
+
+  cursor: pointer;
+}
+
+.sellerPrompt {
+  margin-top: 28px;
+
+  padding-top: 20px;
+
+  border-top: 1px solid #eee;
+
+  display: flex;
+  justify-content: space-between;
+
+  font-size: 12px;
+}
+
+.sellerPrompt a {
+  color: #ff6500;
+  font-weight: 800;
+}
+
+/* SELLER REGISTRATION */
+
+.sellerRegisterPage {
+  min-height: 100vh;
+
+  background: #f5f5f3;
+
+  font-family: Arial, sans-serif;
+}
+
+.sellerRegisterHeader {
+  height: 75px;
+
+  background: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 6%;
+}
+
+.sellerRegisterHeader a {
+  color: #ff6500;
+  margin-left: 10px;
+}
+
+.sellerRegistration {
+  width: min(1150px, 90%);
+
+  margin: auto;
+
+  padding: 70px 0;
+
+  display: grid;
+
+  grid-template-columns:
+    0.8fr 1.2fr;
+
+  gap: 80px;
+}
+
+.sellerIntro h1 {
+  font-size: 48px;
+
+  line-height: 1.1;
+
+  margin: 12px 0 20px;
+}
+
+.sellerIntro > p {
+  color: #777;
+
+  line-height: 1.7;
+
+  margin-bottom: 40px;
+}
+
+.benefit {
+  display: flex;
+
+  gap: 17px;
+
+  margin-bottom: 25px;
+}
+
+.benefit > span {
+  color: #ff6500;
+
+  font-weight: bold;
+}
+
+.benefit p {
+  color: #888;
+
+  margin-top: 5px;
+
+  font-size: 13px;
+}
+
+.sellerForm {
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  box-shadow:
+    0 20px 60px
+    rgba(0, 0, 0, 0.06);
+}
+
+.sellerForm > p {
+  color: #888;
+
+  margin:
+    7px 0 25px;
+}
+
+.sellerForm > label {
+  margin-bottom: 18px;
+}
+
+.formGrid {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 17px;
+}
+
+.formGrid label {
+  margin-bottom: 8px;
+}
+
+.formGrid small {
+  color: #999;
+
+  margin-left: 5px;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+  min-height: 100vh;
+
+  display: grid;
+
+  grid-template-columns:
+    255px 1fr;
+
+  background: #f5f5f3;
+
+  font-family: Arial, sans-serif;
+}
+
+.dashboardSidebar {
+  background: #171717;
+
+  color: white;
+
+  padding: 28px 17px;
+
+  display: flex;
+
+  flex-direction: column;
+}
+
+.dashboardLogo {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  font-size: 19px;
+
+  font-weight: 800;
+
+  padding: 0 10px;
+}
+
+.dashboardSidebar nav {
+  margin-top: 45px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+.dashboardSidebar nav button {
+  text-align: left;
+
+  border: none;
+
+  background: transparent;
+
+  color: #aaa;
+
+  padding: 13px 15px;
+
+  border-radius: 7px;
+
+  cursor: pointer;
+}
+
+.dashboardSidebar nav button:hover,
+.dashboardSidebar nav button.active {
+  background: #292929;
+
+  color: white;
+}
+
+.dashboardSidebar nav button.active {
+  border-left:
+    3px solid #ff6500;
+}
+
+.logoutButton {
+  margin-top: auto;
+
+  border: none;
+
+  background: #292929;
+
+  color: white;
+
+  padding: 12px;
+
+  border-radius: 7px;
+
+  cursor: pointer;
+}
+
+.dashboardMain {
+  padding: 35px;
+}
+
+.dashboardHeader {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 35px;
+}
+
+.dashboardHeader h1 {
+  margin-top: 7px;
+
+  font-size: 33px;
+}
+
+.sellerAccount {
+  display: flex;
+
+  gap: 10px;
+
+  align-items: center;
+}
+
+.sellerAccount div {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.sellerAccount small {
+  color: #5ca55c;
+}
+
+.statCards {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 15px;
+
+  margin-bottom: 25px;
+}
+
+.statCard {
+  background: white;
+
+  padding: 23px;
+
+  border-radius: 10px;
+
+  border: 1px solid #e5e5e5;
+}
+
+.statCard span {
+  color: #777;
+
+  font-size: 12px;
+}
+
+.statCard strong {
+  display: block;
+
+  font-size: 30px;
+
+  margin: 12px 0;
+}
+
+.statCard small {
+  color: #999;
+}
+
+.dashboardPanel {
+  background: white;
+
+  border:
+    1px solid #e5e5e5;
+
+  border-radius: 10px;
+
+  padding: 25px;
+}
+
+.panelHeader {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  border-bottom:
+    1px solid #eee;
+
+  padding-bottom: 20px;
+}
+
+.panelHeader p {
+  color: #888;
+
+  font-size: 13px;
+
+  margin-top: 5px;
+}
+
+.emptyDashboard {
+  text-align: center;
+
+  padding: 70px 20px;
+}
+
+.emptyDashboard > span {
+  font-size: 40px;
+}
+
+.emptyDashboard h3 {
+  margin-top: 15px;
+}
+
+.emptyDashboard p {
+  color: #888;
+
+  margin: 7px 0 20px;
+}
+
+.adminBadge {
+  margin: 25px 10px 0;
+
+  color: #ff6500;
+
+  font-size: 10px;
+
+  letter-spacing: 2px;
+}
+
+.sellerRow {
+  display: grid;
+
+  grid-template-columns:
+    2fr 1fr 1fr auto;
+
+  gap: 20px;
+
+  align-items: center;
+
+  padding: 15px 0;
+
+  border-bottom:
+    1px solid #eee;
+}
+
+.sellerRow > div {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.sellerRow span {
+  color: #777;
+
+  font-size: 13px;
+}
+
+.approveButton {
+  background: #157b39;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 14px;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+}
+
+/* CUSTOMER */
+
+.simpleDashboard {
+  min-height: 100vh;
+
+  background: #f5f5f3;
+
+  font-family: Arial, sans-serif;
+}
+
+.simpleDashboard header {
+  background: white;
+
+  padding: 15px 6%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.simpleDashboard header button {
+  border: none;
+
+  background: transparent;
+
+  cursor: pointer;
+}
+
+.simpleDashboard main {
+  width: min(1100px, 90%);
+
+  margin: auto;
+
+  padding: 70px 0;
+}
+
+.simpleDashboard h1 {
+  font-size: 43px;
+
+  margin:
+    10px 0 6px;
+}
+
+.customerCards {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 15px;
+
+  margin: 40px 0;
+}
+
+.customerCards > div {
+  background: white;
+
+  padding: 25px;
+
+  border:
+    1px solid #e5e5e5;
+
+  border-radius: 10px;
+}
+
+.customerCards span {
+  font-size: 30px;
+}
+
+.customerCards h3 {
+  margin:
+    20px 0 7px;
+}
+
+.customerCards p {
+  color: #888;
+
+  font-size: 13px;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+  .authPage {
+    grid-template-columns: 1fr;
+  }
+
+  .authLeft {
+    display: none;
+  }
+
+  .sellerRegistration {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard {
+    grid-template-columns: 75px 1fr;
+  }
+
+  .dashboardSidebar {
+    padding: 20px 8px;
+  }
+
+  .dashboardLogo {
+    font-size: 0;
+  }
+
+  .dashboardSidebar nav button {
+    font-size: 0;
+
+    text-align: center;
+  }
+
+  .dashboardSidebar nav button::first-letter {
+    font-size: 20px;
+  }
+
+  .statCards,
+  .customerCards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .formGrid,
+  .statCards,
+  .customerCards {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboardMain {
+    padding: 20px;
+  }
+}
